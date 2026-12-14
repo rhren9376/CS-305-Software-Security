@@ -1,0 +1,30 @@
+
+# Generated build files
+target/
+*.class
+*.log
+
+# Eclipse configuration
+.settings/
+.classpath
+.project
+
+# Cryptographic keys and certificates
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.key
+*.pem
+*.cer
+*.crt
+
+# Credentials and local configuration
+.env
+.env.*
+application-local.properties
+application-secrets.properties
+
+# Operating system files
+.DS_Store
+Thumbs.db
